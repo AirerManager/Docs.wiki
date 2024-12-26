@@ -31,3 +31,7 @@ airer.report(
     console.error('Error while submitting report:', error.message);
 });
 ```
+
+## Authorization
+
+You can find your authorization token [here](https://airer.vercel.app/portal/integrate.html)
