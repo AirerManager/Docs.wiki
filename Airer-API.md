@@ -45,3 +45,6 @@ The response returns the unique report ID if successfully created:
          }
        }'
 
+## Authorization
+
+You can find your authorization token [here](https://airer.vercel.app/portal/integrate.html)
